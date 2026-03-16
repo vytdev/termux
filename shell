@@ -58,6 +58,14 @@ if [ -z "$login" ]; then
   exec "$sh" "$@"
 fi
 
+
+printf "distro [$distro]: " && read ans
+[ -n "$ans" ] && distro="$ans"
+
+printf "user [$user]: " && read ans
+[ -n "$ans" ] && user="$ans"
+
+
 # Start a pulseaudio server.
 if [ -z "$no_pulse" ]; then
   pulseaudio --start --exit-idle-time=-1
