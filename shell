@@ -73,6 +73,8 @@ if [ -z "$no_pulse" ]; then
            auth-ip-acl=127.0.0.1 auth-anonymous=1
 fi
 
+clear
+
 # Start proot-distro.
 exec proot-distro login "$distro" \
         --isolated \
