@@ -78,6 +78,5 @@ clear
 # Start proot-distro.
 exec proot-distro login "$distro" \
         --isolated \
-        --bind /data/data/com.termux/files/home:/root \
         --bind /storage/emulated/0:/disk \
         --user "$user" "$@"
